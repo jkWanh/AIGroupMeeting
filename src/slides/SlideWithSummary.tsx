@@ -1,5 +1,18 @@
+/**
+ * Backward-compatible re-export.
+ *
+ * SlideWithSummary was a custom layout that is now superseded by the
+ * summary-hover behavior built into all Content*Slide templates.
+ *
+ * For backward compatibility, this file provides a thin wrapper
+ * that mirrors the original API so existing demo slides continue
+ * to work without modifications.
+ *
+ * New slides should use ContentImageCardsSlide, ContentSplitSlide,
+ * or ContentCenterSlide from '../core' instead.
+ */
 import React, { useState } from 'react';
-import { SlideLayout } from '../components/Theme';
+import { SlideLayout } from '../core';
 
 type SlideWithSummaryProps = {
   title: React.ReactNode;

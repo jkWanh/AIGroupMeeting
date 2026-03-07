@@ -22,4 +22,5 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
-manim/media/
+tools/manim/media/
+tools/references/

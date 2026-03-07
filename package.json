@@ -1,5 +1,5 @@
 {
-  "name": "zkgpt-slides",
+  "name": "ai-slide-template",
   "private": true,
   "version": "0.0.0",
   "type": "module",
@@ -8,7 +8,7 @@
     "build": "tsc -b && vite build",
     "lint": "eslint .",
     "preview": "vite preview",
-    "manim:render": "bash scripts/render_manim.sh"
+    "manim:render": "bash tools/scripts/render_manim.sh"
   },
   "dependencies": {
     "framer-motion": "^11.18.2",
