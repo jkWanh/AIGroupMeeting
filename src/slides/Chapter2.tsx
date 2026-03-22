@@ -1,12 +1,12 @@
-import React from 'react';
-import ChapterSlide from './ChapterSlide';
+import { ChapterSlide } from '../core';
 
-const Chapter2Slide = () => (
+const Chapter2 = () => (
   <ChapterSlide
-    number="02"
-    title="ZK4LLM 的原语、工作流与挑战"
-    subtitle="witness, commitment, constraint and zero-knowledge protocols"
+    number="CHAPTER 02"
+    title="核心组件：tlookup"
+    subtitle="突破并行查表的性能瓶颈"
+    date="2026年3月"
   />
 );
 
-export default Chapter2Slide;
+export default Chapter2;

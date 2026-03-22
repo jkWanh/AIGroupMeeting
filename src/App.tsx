@@ -1,4 +1,4 @@
-import SlideDeck from './components/SlideDeck'; // 之前写的翻页逻辑
+import { SlideDeck } from './core';
 import { chapterStarts, slides } from './slides';
 
 function App() {

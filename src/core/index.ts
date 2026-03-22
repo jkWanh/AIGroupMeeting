@@ -32,6 +32,7 @@ export {
   Quote,
   BulletList,
   CodeBlock,
+  Mermaid,
 } from './components';
 
 export type {
@@ -50,6 +51,7 @@ export type {
   QuoteProps,
   BulletListProps,
   CodeBlockProps,
+  MermaidProps,
 } from './components';
 
 // ── Templates ───────────────────────────────────────────────────────

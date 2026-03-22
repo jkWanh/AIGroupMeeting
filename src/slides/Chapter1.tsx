@@ -1,12 +1,12 @@
-import React from 'react';
-import ChapterSlide from './ChapterSlide';
+import { ChapterSlide } from '../core';
 
-const Chapter1Slide = () => (
+const Chapter1 = () => (
   <ChapterSlide
-    number="01"
-    title="ZKML 的演进与时代局限"
-    subtitle="从 CNN 到 Transformer 的范式转移"
+    number="CHAPTER 01"
+    title="引言与背景"
+    subtitle="Background & Motivation"
+    date="2026年3月"
   />
 );
 
-export default Chapter1Slide;
+export default Chapter1;

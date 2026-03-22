@@ -21,6 +21,7 @@ export type ContentImageCardsSlideProps = {
     alt: string;
     caption?: string;
     subcaption?: string;
+    heightClass?: string;
   };
   /** Optional note below the image */
   imageNote?: React.ReactNode;
@@ -88,6 +89,7 @@ const ContentImageCardsSlide = ({
                 alt={image.alt}
                 caption={image.caption}
                 subcaption={image.subcaption}
+                heightClass={image.heightClass}
               />
             </div>
             {imageNote && (

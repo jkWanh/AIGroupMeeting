@@ -1,62 +1,61 @@
 # 演示文稿总体大纲
 
-> 本文件定义演示文稿的**整体结构**：元信息、章节顺序、以及全局页面（标题、目录、致谢）。
-> 各章节的详细页面在对应的 `ch*.md` 文件中描述。
-
 ## 元信息
 
 ```yaml
-topic: "面向 Transformer 时代的高性能零知识证明架构"
-presenter: "王景宽"
-date: "2026年1月"
-reference: >
-  Qu, Wenjie, et al. "zkGPT: An Efficient Non-interactive
-  Zero-knowledge Proof Framework for LLM Inference."
-  USENIX Security 2025.
+topic: "zkLLM: 面向大语言模型的零知识证明"
+presenter: "你的名字"
+date: "2026年3月"
+reference: "Sun, H., Li, J., & Zhang, H. (2024). zkLLM: Zero Knowledge Proofs for Large Language Models. CCS '24."
+
 ```
 
 ## 章节结构
 
 | 章节文件 | 章节标题 | 说明 |
-|---------|----------|------|
-| (opening) | 标题 + 目录 | 定义在本文件下方 |
-| ch1.md | ZKML 的演进与时代局限 | 从 CNN 到 Transformer 的范式转移 |
-| ch2.md | ZK4LLM 的原语、工作流与挑战 | 承诺、约束与零知识保障机制 |
-| ch3.md | zkGPT 核心技术 | 线性 & 非线性极致协同优化 |
-| ch4.md | 性能验证与未来愿景 | 性能、内存与流水线展望 |
-| (closing) | 致谢 | 定义在本文件下方 |
+| --- | --- | --- |
+| ch1.md | 引言与背景 | LLM 合规挑战与通用 ZKP 应用的局限性 |
+| ch2.md | 核心组件：tlookup | 突破串行瓶颈的并行查表方案（单变量） |
+| ch3.md | 核心组件：zkAttn | 化解 Attention 多变量维度的巧妙设计 |
+| ch4.md | 细节优化与性能分析 | 量化工程技巧与 13B 模型实验数据验证 |
 
 ---
 
 ## 标题页
 
-- type: title
-- title: 面向 Transformer 时代的高性能零知识证明架构
-- subtitle: High-Performance ZK-Proof Architecture for the Transformer Era
-- presenter: 王景宽
-- date: 2026年1月
-- references: >
-    Qu, Wenjie, et al. "zkGPT: ..." USENIX Security 2025.
+* type: title
+* title: zkLLM：面向大语言模型的零知识证明
+* subtitle: Zero Knowledge Proofs for Large Language Models
+* presenter: 你的名字
+* date: 2026年3月
+* references: >
+Sun, Haochen, Jason Li, and Hongyang Zhang. "zkLLM: Zero Knowledge Proofs for Large Language Models." CCS '24.
 
 ---
 
 ## 目录页
 
-- type: agenda
-- items:
-  - title: "1. ZKML 的演进与时代局限"
-    description: 从 CNN 到 Transformer 的范式转移
-  - title: "2. ZK4LLM 的原语、工作流与挑战"
-    description: 承诺、约束与零知识保障机制
-  - title: "3. zkGPT 核心技术"
-    description: 线性 & 非线性极致协同优化
-  - title: "4. 性能验证与未来愿景"
-    description: 性能、内存与流水线展望
+* type: agenda
+* title: 目录
+* subtitle: Agenda
+* columns: 2
+* items:
+* title: "1. 引言与背景"
+description: 监管挑战与现有方案的痛点
+* title: "2. 核心组件：tlookup"
+description: 基于有理函数极点的并行查表
+* title: "3. 核心组件：zkAttn"
+description: 专为注意力机制设计的 ZKP 协议
+* title: "4. 细节优化与性能分析"
+description: 工程量化技巧与实验评估
+
+
 
 ---
 
 ## 致谢页
 
-- type: thanks
-- title: 谢谢
-- date: 2026年1月
+* type: thanks
+* title: 谢谢
+* date: 2026年3月
+

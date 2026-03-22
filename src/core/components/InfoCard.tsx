@@ -5,8 +5,8 @@ import { cls } from '../theme';
 export type InfoCardItem = {
   icon: string;
   title: string;
-  summary: string;
-  detail: string;
+  summary: React.ReactNode;
+  detail: React.ReactNode;
 };
 
 export type InfoCardGridProps = {

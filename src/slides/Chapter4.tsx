@@ -1,12 +1,12 @@
-import React from 'react';
-import ChapterSlide from './ChapterSlide';
+import { ChapterSlide } from '../core';
 
-const Chapter4Slide = () => (
+const Chapter4 = () => (
   <ChapterSlide
-    number="04"
-    title="性能验证与未来愿景"
-    subtitle="性能对标与工程落地思考"
+    number="CHAPTER 04"
+    title="细节优化与性能分析"
+    subtitle="从理论走向 13B 模型的工程落地"
+    date="2026年3月"
   />
 );
 
-export default Chapter4Slide;
+export default Chapter4;

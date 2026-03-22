@@ -1,10 +1,5 @@
-import React from 'react';
-import { SlideLayout } from '../components/Theme';
+import { ThanksSlide } from '../core';
 
-const ThanksSlide = () => (
-  <SlideLayout title="谢谢" headerAlign="center" centerHeader footerDate="2026年1月">
-    <></>
-  </SlideLayout>
-);
+const Thanks = () => <ThanksSlide title="谢谢" date="2026年3月" />;
 
-export default ThanksSlide;
+export default Thanks;

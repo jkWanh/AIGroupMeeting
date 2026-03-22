@@ -30,3 +30,6 @@ export type { BulletListProps } from './BulletList';
 
 export { default as CodeBlock } from './CodeBlock';
 export type { CodeBlockProps } from './CodeBlock';
+
+export { default as Mermaid } from './Mermaid';
+export type { MermaidProps } from './Mermaid';

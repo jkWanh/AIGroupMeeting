@@ -1,23 +1,15 @@
-import React from 'react';
-import { SlideLayout, Card } from '../components/Theme';
+import { AgendaSlide } from '../core';
 
-const AgendaSlide = () => (
-  <SlideLayout title="目录" subtitle="Agenda" footerDate="2026年1月">
-    <div className="grid grid-cols-2 gap-6">
-      <Card title="1. ZKML 的演进与时代局限">
-        <p className="text-slate-600">从 CNN 到 Transformer 的范式转移</p>
-      </Card>
-      <Card title="2. ZK4LLM 的原语、工作流与挑战">
-        <p className="text-slate-600">承诺、约束与零知识保障机制</p>
-      </Card>
-      <Card title="3. zkGPT 核心技术">
-        <p className="text-slate-600">线性 & 非线性极致协同优化</p>
-      </Card>
-      <Card title="4. 性能验证与未来愿景">
-        <p className="text-slate-600">性能、内存与流水线展望</p>
-      </Card>
-    </div>
-  </SlideLayout>
+const Agenda = () => (
+  <AgendaSlide
+    items={[
+      { title: '1. 引言与背景', description: '问题设定、技术瓶颈与 Transformer 组件映射' },
+      { title: '2. 核心组件：tlookup', description: '基于有理函数等价的 O(n) 并行查找论证' },
+      { title: '3. 核心组件：zkAttn', description: '注意力机制的位移不变性与指数同态分解' },
+      { title: '4. 工程优化与实验分析', description: '截断策略、误差分析与 13B 模型基准测试' },
+    ]}
+    date="2026年3月"
+  />
 );
 
-export default AgendaSlide;
+export default Agenda;

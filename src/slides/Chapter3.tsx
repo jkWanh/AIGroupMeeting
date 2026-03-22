@@ -1,12 +1,12 @@
-import React from 'react';
-import ChapterSlide from './ChapterSlide';
+import { ChapterSlide } from '../core';
 
-const Chapter3Slide = () => (
+const Chapter3 = () => (
   <ChapterSlide
-    number="03"
-    title="zkGPT 核心技术"
-    subtitle="线性与非线性的极致优化"
+    number="CHAPTER 03"
+    title="核心组件：zkAttn"
+    subtitle="化解注意力机制的多变量维数灾难"
+    date="2026年3月"
   />
 );
 
-export default Chapter3Slide;
+export default Chapter3;
